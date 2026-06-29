@@ -1,4 +1,4 @@
-# 
+# Instantâneo AI Emotion Detection from Text ferramentas. Com ética de IA e modelos de aprendizado profundo — otimizado para máximo desempenho.
 
 
 
